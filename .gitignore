@@ -1,0 +1,15 @@
+# Data and models (keep private)
+data/*
+!data/sample_messages.csv
+*.pkl
+*.csv
+!data/sample_messages.csv
+
+# Videos
+*.mp4
+*.mov
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+.env
