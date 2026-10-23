@@ -1,5 +1,9 @@
 # Phishing SMS Detection in Bangladeshi Mobile Banking
 
+[![Demo video](assets/app_screenshot.png)](https://youtu.be/https://www.youtube.com/shorts/Jll6J8PjA48?feature=share)
+
+Watch the 1-minute demo on YouTube.
+
 Machine learning for detecting SMS phishing ("smishing") that imitates bKash, Nagad, and Rocket transaction messages, including code-mixed Bangla-English ("Banglish") text. Undergraduate thesis, Department of CSE, Notre Dame University Bangladesh (June 2026).
 
 **Result:** 94.86% accuracy and 97% spam recall with a Hard Voting Ensemble; 100% spam recall on the test set with an added dual-gate detector (threshold 0.70).
