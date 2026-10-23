@@ -1,6 +1,14 @@
 # Phishing SMS Detection in Bangladeshi Mobile Banking
 
-[![Demo video](assets/app_screenshot.png)](https://youtu.be/https://www.youtube.com/shorts/Jll6J8PjA48?feature=share)
+<p align="center">
+  <a href="https://youtu.be/YOUR_VIDEO_ID">
+    <img src="assets/demo-thumbnail.png" alt="Watch the demo video" width="300">
+  </a>
+  <br><br>
+  <a href="https://youtu.be/YOUR_VIDEO_ID">
+    <img src="https://img.shields.io/badge/%E2%96%B6%20Watch%20the%201--minute%20demo-YouTube-red?logo=youtube&logoColor=white" alt="Watch the demo on YouTube">
+  </a>
+</p>
 
 Watch the 1-minute demo on YouTube.
 
